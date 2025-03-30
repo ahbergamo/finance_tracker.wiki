@@ -1,5 +1,3 @@
-# Home
-
 **FRacker** is a self-hosted personal finance tracker built with Flask and MariaDB, designed to run in Docker and connect to an external database — like a Synology NAS.
 
 It helps you:
